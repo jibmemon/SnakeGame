@@ -1,0 +1,6 @@
+{
+  "name": "Snake Game",
+  "description": "A visually polished, responsive classic Snake game with keyboard and mobile touch controls, retro synth sound effects, and local high score tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
